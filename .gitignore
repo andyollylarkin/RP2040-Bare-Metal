@@ -1,0 +1,5 @@
+*.elf
+*.o
+*.uf2
+*.bin
+boot2_padded.S
